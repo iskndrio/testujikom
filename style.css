@@ -1,0 +1,19 @@
+.card {
+    position: relative;
+}
+
+.card-img {
+    object-fit: cover;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0;
+    background-color: rgba(16, 16, 17, 0.4);
+    pointer-events: none;
+  }
+
+  .jurusan-cardjur:hover {
+    color: wheat;
+  }
